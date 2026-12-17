@@ -47,7 +47,7 @@ tech:["Python","Flask","TensorFlow","Deep Learning","EfficientNet","ResNet","Xce
 
 
 {n:"MockMate",t:"AI-Powered Mock Interview Platform",
-c:"#D8B8A4",gh:"https://github.com/YOUR-HANDLE/mockmate",
+c:"#D8B8A4",gh:"https://github.com/JhanviGiri/MockMate-AI-Interview-Platform",
 o:"An interview preparation platform that simulates real interviews and analyzes performance through speech, facial expressions and visual behaviour.",
 p:"Traditional preparation tools focus on answers but give limited feedback on communication, confidence, expressions and presentation.",
 s:["Interactive mock interviews using webcam and microphone.","Faster-Whisper for speech-to-text transcription.","Sentence Transformers to compare answers with expected answers.","DeepFace for facial analysis and visual behaviour.","OpenCV for webcam processing.","Analysis of speaking pace, filler words and sentiment.","Performance reports with statistics and graphs."],f:["AI-generated interview questions","Speech transcription","Answer similarity analysis","Facial expression analysis","Speaking pace and filler-word analysis","Graphical feedback and improvement suggestions"],
@@ -64,7 +64,7 @@ tech:["ADD ACTUAL MALLCOM TECHNOLOGIES"]},
 
 
 {n:"Mental Health Assistant",t:"AI-Powered Mental Health Chatbot",
-c:"#E6D8C6",gh:"https://github.com/Priyalnamdev/MentalHealthAssistantApplication",
+c:"#E6D8C6",gh:"https://github.com/JhanviGiri/MindHaven-Mental-Health-Chatbot",
 o:"A wellness chatbot offering conversational support, mood tracking and personalized interaction through intelligent response generation.",
 p:"People need an accessible place to express feelings, track moods and revisit earlier conversations in an organized way.",
 s:["Chatbot using a separately trained custom model for supported wellness queries.","Open-source Mistral model as an additional response generator.","Two-stage flow: trained model first, Mistral when no suitable response exists.","User authentication and persistent conversation history.","Mood tracking to record emotional state.","Conversations organized chronologically."],
